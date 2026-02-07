@@ -1,107 +1,87 @@
-/* Global styles */
+/* App.css */
+
 body {
   margin: 0;
-  font-family: "Poppins", Arial, sans-serif;
-  background: linear-gradient(135deg, #74ebd5, #9face6);
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   min-height: 100vh;
 }
 
-/* App container */
 .app {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  width: 400px;
+  max-width: 90%;
+  padding: 20px;
   text-align: center;
 }
 
-/* Header */
-.header {
-  padding: 20px;
-  color: white;
+.header h1 {
+  margin: 0;
   font-size: 28px;
-  font-weight: bold;
-  letter-spacing: 1px;
+  color: #0077b6;
 }
 
-/* Main section */
 .section {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  margin-top: 20px;
 }
 
-/* Glass card */
-.section {
-  background: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(10px);
-  padding: 40px;
-  border-radius: 20px;
-  width: 320px;
-  margin: auto;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
-}
-
-/* Input */
-input {
-  width: 100%;
-  padding: 12px;
-  font-size: 16px;
-  border: none;
-  border-radius: 10px;
+input[type="text"] {
+  padding: 10px;
+  width: 70%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
   outline: none;
-  margin-bottom: 15px;
-  background: rgba(21, 17, 17, 0.8);
+  font-size: 14px;
 }
 
-/* Button */
 button {
-  width: 100%;
-  padding: 12px;
-  font-size: 16px;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  color: white;
+  padding: 10px 16px;
+  margin-left: 10px;
+  background: #0077b6;
+  color: #fff;
   border: none;
-  border-radius: 10px;
+  border-radius: 6px;
   cursor: pointer;
-  transition: 0.3s;
+  font-size: 14px;
+  transition: background 0.3s ease;
 }
 
 button:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  background: #023e8a;
 }
 
-/* Weather card */
-.weather {
-  margin-top: 20px;
-  padding: 20px;
-  border-radius: 15px;
-  background: rgba(255, 255, 255, 0.85);
-  color: #333;
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
-}
-
-.weather h2 {
-  margin-bottom: 10px;
-}
-
-.weather p {
-  margin: 6px 0;
-  font-size: 15px;
-}
-
-/* Error */
 .error {
-  color: #ff4d4d;
+  color: #d90429;
   margin-top: 10px;
   font-weight: bold;
 }
 
-/* Footer */
-.footer {
+.weather {
+  margin-top: 20px;
+  text-align: left;
+  background: #f1f9ff;
   padding: 15px;
-  color: white;
+  border-radius: 8px;
+}
+
+.weather h2 {
+  margin: 0 0 10px;
+  color: #03045e;
+}
+
+.weather p {
+  margin: 6px 0;
   font-size: 14px;
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #555;
 }
